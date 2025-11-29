@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --retro-primary: #ff6b35;
+    --retro-secondary: #f7c548;
+    --retro-accent: #00d4aa;
+    --retro-dark: #1a1a2e;
+    --retro-darker: #0f0f1a;
+    --retro-border: #ff6b35;
+  }
+
+  * {
+    box-sizing: border-box;
+    font-family: 'Bangers', cursive !important;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Bangers', cursive !important;
+    background-color: var(--retro-darker);
+    color: #ffffff;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: 0.5px;
+  }
+
+  input, textarea, select, button {
+    font-family: 'Bangers', cursive !important;
+  }
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Retro button styles */
+.retro-btn {
+  font-family: 'Bangers', cursive;
+  letter-spacing: 1px;
+  border: 3px solid var(--retro-border);
+  background: linear-gradient(180deg, var(--retro-primary) 0%, #cc5429 100%);
+  color: white;
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 4px 4px 0px #000, inset 0 0 0 2px rgba(255,255,255,0.2);
+  text-shadow: 2px 2px 0px rgba(0,0,0,0.5);
+}
+
+.retro-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #000, inset 0 0 0 2px rgba(255,255,255,0.3);
+}
+
+.retro-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000, inset 0 0 0 2px rgba(255,255,255,0.2);
+}
+
+.retro-btn-secondary {
+  background: linear-gradient(180deg, var(--retro-secondary) 0%, #c9a03a 100%);
+  border-color: var(--retro-secondary);
+}
+
+.retro-btn-accent {
+  background: linear-gradient(180deg, var(--retro-accent) 0%, #00a888 100%);
+  border-color: var(--retro-accent);
+}
+
+/* Retro input styles */
+.retro-input {
+  font-family: 'Bangers', cursive;
+  letter-spacing: 1px;
+  background: var(--retro-dark);
+  border: 3px solid var(--retro-border);
+  color: white;
+  padding: 12px 16px;
+  font-size: 1rem;
+  box-shadow: 4px 4px 0px #000;
+}
+
+.retro-input:focus {
+  outline: none;
+  border-color: var(--retro-accent);
+  box-shadow: 4px 4px 0px #000, 0 0 10px var(--retro-accent);
+}
+
+.retro-input::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+/* Retro card styles */
+.retro-card {
+  background: var(--retro-dark);
+  border: 3px solid var(--retro-border);
+  box-shadow: 6px 6px 0px #000;
+  padding: 20px;
+}
+
+/* Scanline effect */
+.scanlines::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.1) 0px,
+    rgba(0, 0, 0, 0.1) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+  z-index: 9999;
+}
+
+/* Glow text */
+.glow-text {
+  text-shadow: 0 0 10px var(--retro-primary), 0 0 20px var(--retro-primary), 0 0 30px var(--retro-primary);
+}
+
+/* Mobile optimizations */
+@media (max-width: 640px) {
+  .retro-btn {
+    padding: 10px 18px;
+    font-size: 1rem;
+  }
+  
+  .retro-input {
+    padding: 10px 14px;
+    font-size: 0.95rem;
+  }
+}
+
+/* QR Scanner Styles */
+#qr-reader {
+  border: none !important;
+  width: 100% !important;
+}
+
+#qr-reader video {
+  width: 100% !important;
+  border-radius: 8px;
+}
+
+#qr-reader__scan_region {
+  background: transparent !important;
+}
+
+#qr-reader__scan_region img {
+  display: none !important;
+}
+
+#qr-reader__dashboard {
+  display: none !important;
+}
+
+#qr-shaded-region {
+  border-color: var(--retro-primary) !important;
+}
