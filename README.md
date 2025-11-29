@@ -47,6 +47,16 @@ IT Asset Tracker is a **web-based application optimized for mobile devices** tha
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshot-1.png" width="250" alt="Dashboard">
+  <img src="screenshot-2.png" width="250" alt="Assets List">
+  <img src="screenshot-3.png" width="250" alt="Asset Detail">
+</p>
+
+---
+
 ## 🛠️ Tech Stack
 
 | Category | Technology |
@@ -228,5 +238,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <p align="center">
-  Made with ❤️ by <a href="https://github.com/gruntcode">gruntcode</a>
+  Made with 🧠 by <a href="https://github.com/gruntcode">gruntcode</a>
 </p>
